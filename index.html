@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>lunameals.com</title>
+<style>html,body{margin:0;background:#fff}</style>
+<script id="maria-links" type="application/json">{"creamy-fettuccine-chicken-alfredo":"https://lunameals.com/creamy-fettuccine-chicken-alfredo/","juicy-smash-burger-tacos":"https://lunameals.com/juicy-smash-burger-tacos/","quick-garlic-butter-chicken":"https://lunameals.com/quick-garlic-butter-chicken/","hearty-italian-sausage-tortellini-soup":"https://lunameals.com/hearty-italian-sausage-tortellini-soup/","family-crockpot-chicken-and-rice-casserole":"https://lunameals.com/family-crockpot-chicken-and-rice-casserole/","greek-tzatziki-chicken-salad":"https://lunameals.com/greek-tzatziki-chicken-salad/","ritz-cracker-chicken-casserole":"https://lunameals.com/ritz-cracker-chicken-casserole/","hearty-cajun-white-chicken-chili":"https://lunameals.com/hearty-cajun-white-chicken-chili/","homemade-ground-beef-and-potato-soup":"https://lunameals.com/homemade-ground-beef-and-potato-soup/","comforting-beefaroni":"https://lunameals.com/comforting-beefaroni/","simple-rotisserie-chicken-and-rice-casserole":"https://lunameals.com/simple-rotisserie-chicken-and-rice-casserole/","creamy-sun-dried-tomato-garlic-chicken":"https://lunameals.com/creamy-sun-dried-tomato-garlic-chicken/","frozen-taquito-enchiladas":"https://lunameals.com/frozen-taquito-enchiladas/","root-beer-float-pie":"https://lunameals.com/root-beer-float-pie/","easy-slow-cooker-chicken-dinner":"https://lunameals.com/easy-slow-cooker-chicken-dinner/","cheesy-ground-beef-tater-tot-casserole":"https://lunameals.com/cheesy-ground-beef-tater-tot-casserole/","miso-glazed-sweet-potato-buddha-bowl":"https://lunameals.com/miso-glazed-sweet-potato-buddha-bowl/","strawberry-banana-pudding-dream":"https://lunameals.com/strawberry-banana-pudding-dream/","vegan-gluten-free-naan":"https://lunameals.com/vegan-gluten-free-naan/","easy-chicken-cobbler-dinner-casserole-made-with-red-lobster-biscuit-mix":"https://lunameals.com/easy-chicken-cobbler-dinner-casserole-made-with-red-lobster-biscuit-mix/","vegan-potato-bake-gluten-free":"https://lunameals.com/vegan-potato-bake-gluten-free/","turmeric-rice-with-chickpeas":"https://lunameals.com/turmeric-rice-with-chickpeas/","butter-swim-parmesan-roasted-potatoes":"https://lunameals.com/butter-swim-parmesan-roasted-potatoes/","the-best-pasta-soup":"https://lunameals.com/the-best-pasta-soup/","easy-chicken-and-dumplings-with-biscuits":"https://lunameals.com/easy-chicken-and-dumplings-with-biscuits/","bubble-up-biscuit-pizza-casserole":"https://lunameals.com/bubble-up-biscuit-pizza-casserole/","cheesy-chicken-mexican-rice-casserole":"https://lunameals.com/cheesy-chicken-mexican-rice-casserole/","cottage-cheese-ground-beef-and-sweet-potato-bowls":"https://lunameals.com/cottage-cheese-ground-beef-and-sweet-potato-bowls/","homemade-lasagna-soup":"https://lunameals.com/homemade-lasagna-soup/","irresistible-shrimp-and-grits":"https://lunameals.com/irresistible-shrimp-and-grits/","mediterranean-cottage-cheese-pasta-salad":"https://lunameals.com/mediterranean-cottage-cheese-pasta-salad/","bruschetta-chicken-casserole":"https://lunameals.com/bruschetta-chicken-casserole/","cheesy-potato-burritos-with-crispy-tater-tots":"https://lunameals.com/cheesy-potato-burritos-with-crispy-tater-tots/","mexican-chicken-with-cheese-sauce":"https://lunameals.com/mexican-chicken-with-cheese-sauce/","slow-cooker-teriyaki-chicken":"https://lunameals.com/slow-cooker-teriyaki-chicken/","healthy-cottage-cheese-tuna-salad":"https://lunameals.com/healthy-cottage-cheese-tuna-salad/","classic-potato-leek-soup-with-dill":"https://lunameals.com/classic-potato-leek-soup-with-dill/","roasted-sweet-potato-salad":"https://lunameals.com/roasted-sweet-potato-salad/","homemade-ground-turkey-pasta-bake":"https://lunameals.com/homemade-ground-turkey-pasta-bake/","easy-broccoli-cheese-rice-casserole":"https://lunameals.com/easy-broccoli-cheese-rice-casserole/","one-pan-mexican-quinoa":"https://lunameals.com/one-pan-mexican-quinoa/","grandmas-lentil-soup":"https://lunameals.com/grandmas-lentil-soup/","sweet-spicy-hot-honey-garlic-pizza":"https://lunameals.com/sweet-spicy-hot-honey-garlic-pizza/","oven-baked-cheesy-tacos":"https://lunameals.com/oven-baked-cheesy-tacos/","quick-mediterranean-chicken-casserole":"https://lunameals.com/quick-mediterranean-chicken-casserole/","ground-beef-potato-casserole":"https://lunameals.com/ground-beef-potato-casserole/","trisha-yearwoods-spinach-casserole":"https://lunameals.com/trisha-yearwoods-spinach-casserole/","creamy-ranch-chicken-crock-pot":"https://lunameals.com/creamy-ranch-chicken-crock-pot/","crockpot-olive-garden-pasta-fagioli":"https://lunameals.com/crockpot-olive-garden-pasta-fagioli/","creamy-herb-chicken-thighs-with-carrots-mash":"https://lunameals.com/creamy-herb-chicken-thighs-with-carrots-mash/"}</script>
+<script>
+(function () {
+  var links = JSON.parse(document.getElementById("maria-links").textContent);
+  var parts = location.search.replace(/^\?/, "").split("&");
+  var slug = "";
+  try { slug = decodeURIComponent(parts.shift() || ""); } catch (e) {}
+  slug = slug.toLowerCase().replace(/\/+$/, "");
+  var to = links[slug];
+  if (!to) { document.title = "Page not found"; document.addEventListener("DOMContentLoaded", function () { document.body.textContent = "Page not found."; }); return; }
+  var extra = parts.filter(Boolean).join("&");
+  if (extra) {
+    var h = to.indexOf("#"), hash = h < 0 ? "" : to.slice(h), u = h < 0 ? to : to.slice(0, h);
+    to = u + (u.indexOf("?") < 0 ? "?" : "&") + extra + hash;
+  }
+  location.replace(to);
+})();
+</script>
+</head>
+<body>
+</body>
+</html>
